@@ -4,16 +4,14 @@ When starting in a new project the first thing to import is the 'default data'.
 This data consists of the biosphere3 database which contains a number of standardized biosphere flows and a large amount of pre-made Impact Categories (Viewable in the 'Impact Categories' tab on the left). 
 - When starting in a new project the first thing to import is the 'default data'.
 - This data consists of the `biosphere3` database which contains a number of standardized biosphere flows and a large amount of pre-made `Impact Categories` (Viewable in the 'Impact Categories' tab on the left).
-
+- The button Add default data (biosphere flows and impact categories) will add these to the project.
 > **What is Biospher flow and why is it needed?**
+>
 > These are the physical exchanges of materials and energy between the technosphere (everything human-made) and the biosphere (natural environment). 
+>
 > They include emissions to air, water, and soil, as well as resource extractions from the environment. 
+>
 > 보통 impact category는 technosphere와 연결된 biosphere를 통해 계산을 하기 때문에 꼭 필요하다..
-
-
-The button Add default data (biosphere flows and impact categories) will add these to the project.
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9ae32807-ef00-47ef-8f9b-136d597061b4/fc585220-d36f-4ace-85b2-d926fa4071fa/Untitled.png)
-
 
 
 ***
