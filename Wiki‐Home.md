@@ -10,9 +10,9 @@ We've prepared a series of short tutorials to provide you with step-by-step guid
 
 🔧[ 1. Installation](https://github.com/LCA-ActivityBrowser/activity-browser?tab=readme-ov-file#installation)
 
-📥[ 2. Importing Data](https://github.com/BaristaShaun/AB-wiki.wiki.git)
+📥[ 2. Importing Data](https://github.com/BaristaShaun/AB-wiki/wiki/2.-Importing-Data)
 
-📊[ 3. Inventory Modeling](https://github.com/BaristaShaun/AB-wiki.wiki.git)
+📊[ 3. Inventory Modeling](https://github.com/BaristaShaun/AB-wiki/wiki/3.-Inventory-Modeling)
 
 📈[ 4. Analyzing LCA Results](https://github.com/BaristaShaun/AB-wiki.wiki.git)
 
