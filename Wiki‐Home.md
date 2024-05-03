@@ -2,8 +2,7 @@
 
 The Activity Browser (AB) is an open source LCA software that builds on top of the Brightway LCA framework. 
 
-
-- **Brightway Documentation**: Check out the [Brightway framework documentation](https://2.docs.brightway.dev/intro.html#main-brightway2-components) to understand the key components and terminology.
+Check out the [Brightway framework documentation](https://2.docs.brightway.dev/intro.html#main-brightway2-components) to understand the key components and terminology.
 
 ## Tutorials
 
